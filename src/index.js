@@ -4,7 +4,7 @@ import './index.css';
 import './newUi/tokens.css';
 import './newUi/override.css';
 import './newUi/loading.css';
-import logoMask from './Assets/Images/PlanieLogoMark.svg';
+import logoMask from './Assets/Images/PlanieLogoPin.svg';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 

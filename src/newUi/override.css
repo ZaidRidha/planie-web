@@ -42,12 +42,13 @@ html body .pd-sidebar {
 }
 /* Old logo image dies; new masked logo + wordmark rendered purely in CSS so
    every page's sidebar copy is fixed at once (no markup edits). */
-html body .pd-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+html body .pd-logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
 html body .pd-logo img { display: none; }
 html body .pd-logo::before {
   content: "";
-  width: 26px;
-  height: 26px;
+  /* Pin mark (PlanieLogoPin.svg, cropped to the glyph, ~0.82:1) */
+  width: 23px;
+  height: 28px;
   flex-shrink: 0;
   background: var(--nu-cream);
   -webkit-mask-image: var(--nu-logo-mask);
@@ -363,6 +364,8 @@ html.plie-dark [data-noinvert] {
   }
   html body .pd-sidebar > div:first-child { display: contents; }
   html body .pd-logo { grid-area: logo; margin: 0; padding: 0; justify-content: flex-start; }
+  html body .pd-logo { gap: 9px; }
+  html body .pd-logo::before { width: 20px; height: 24px; }
   html body .pd-logo::after { font-size: 16px; }
   html body .pd-nav {
     grid-area: nav;

@@ -26,8 +26,8 @@
   padding: 0 10px 28px;
 }
 .nu-sidebar-logo {
-  width: 26px;
-  height: 26px;
+  width: 23px;
+  height: 28px;
   background: var(--nu-cream);
   -webkit-mask-size: contain;
   mask-size: contain;

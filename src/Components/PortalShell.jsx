@@ -10,7 +10,7 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { usePartnerAuth } from "../Context/PartnerAuthContext";
-import logoMask from "../Assets/Images/PlanieLogoMark.svg";
+import logoMask from "../Assets/Images/PlanieLogoPin.svg";
 import "../newUi/tokens.css";
 import "../newUi/shell.css";
 
